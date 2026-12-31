@@ -23,6 +23,7 @@
 ### Checklists
 - [CRA Reporting obligations for Manufacturers - Resource Guide](/CRA/checklists/Manufacturers_September_Checklist.html)
 - [CRA Reporting obligations for Stewards - Resource Guide](/CRA/checklists/Stewards_December_Checklist.html)
+- [CRA Voluntary Reporting - Quick Guide](/CRA/checklists/Voluntary_Reporting_Guide.html)
 - [PSIRT Obligations Checklist](/CRA/checklists/PSIRT_Obligations_Checklist.html)
 
 ### EU Authorities
